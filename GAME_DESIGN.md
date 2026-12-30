@@ -19,4 +19,10 @@
 ## Audio System
 - Uses the Web Audio API to synthesize crystalline chimes, rotation clicks, pattern match arpeggios, collision feedback, and victory/defeat cues with zero external audio files.
 
+## Future Ideas
+- Level 3 (*Amethyst Core*) with rotating crystal mirrors and dual wind zones.
+- High-score / best-moves tracker stored in `localStorage`.
+- Optional colorblind-friendly bobbin facet shapes and seam markers.
+
+
 
