@@ -1,0 +1,12 @@
+# Game Design Notes — G1728: Geode Bobbin
+
+## Core Loop
+1. Observe the target seam patterns shown on the geode hollow canvas.
+2. Select and wind thread across the faceted quartz bobbins in sequence.
+3. Rotate bobbin crystal facets as needed for alignment and style.
+4. Match exact seam patterns to trigger move refunds and highlight completed veins.
+5. Clear all patterns before the move budget or spool capacity hits zero.
+
+## Level Balancing
+- **Level 1 (Quartz Nursery):** 5 two-node bobbins, 2 target seam patterns, 14 moves, 1150 spool capacity, calm air, no active crystal shards.
+- **Level 2 (Resonant Rift):** 7 three-node bobbins, 3 target seam patterns, 14 moves, 1200 spool capacity, East Drift wind current, and 2 moving resonant crystal shards.
