@@ -10,3 +10,9 @@
 ## Level Balancing
 - **Level 1 (Quartz Nursery):** 5 two-node bobbins, 2 target seam patterns, 14 moves, 1150 spool capacity, calm air, no active crystal shards.
 - **Level 2 (Resonant Rift):** 7 three-node bobbins, 3 target seam patterns, 14 moves, 1200 spool capacity, East Drift wind current, and 2 moving resonant crystal shards.
+
+## Controls & Accessibility
+- Supports mouse, touch/pointer, and full keyboard navigation (`Arrow Keys` / `WASD`, `Space` / `Enter`, `R` / `Q` / `E`, `P`, `Z`).
+- On-screen toolbar mirrors every keyboard action for mobile and tablet players.
+- Sound effects can be toggled on/off anytime during gameplay.
+
