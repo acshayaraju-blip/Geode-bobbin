@@ -13,3 +13,13 @@ Uses `requestAnimationFrame` with clamped delta time (`dt <= 0.05s`) for smooth 
 
 ## Collision Detection
 Thread-to-shard collisions use point-to-segment distance math (`segmentPointDistance`) between consecutive wound bobbins and each moving crystal shard's radius.
+
+## Render Pipeline
+Each frame renders in order:
+1. Geode background gradient, cave crystal formations, and ambient quartz dust.
+2. Target seam pattern guides and mini-legend.
+3. Animated wind current indicator (when active).
+4. Glowing quadratic tensioned thread lines.
+5. Quartz-facet hexagonal bobbins with selection halos.
+6. Moving resonant crystal shards and spark particles.
+
