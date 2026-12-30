@@ -11,3 +11,10 @@
 - Balanced Level 1 (*Quartz Nursery*) and Level 2 (*Resonant Rift*).
 - Pause/resume, instant restart, responsive desktop/mobile layout, and Web Audio crystalline sound effects.
 - Added `README.md`, `LICENSE` (MIT), and `.gitignore`.
+
+### Verified (Phase 25)
+- Mouse, touch, and keyboard controls (select, wind, rotate, pause, restart).
+- Tensioned thread rendering, exact seam pattern matching, and move refunds.
+- Spool capacity depletion, wind drift indicator, and Level 2 crystal shard collisions.
+- Both Level 1 and Level 2 win/lose transitions and responsive layouts.
+
