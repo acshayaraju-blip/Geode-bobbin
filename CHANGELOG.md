@@ -18,3 +18,8 @@
 - Spool capacity depletion, wind drift indicator, and Level 2 crystal shard collisions.
 - Both Level 1 and Level 2 win/lose transitions and responsive layouts.
 
+### Documentation Added
+- `GAME_DESIGN.md`, `ARCHITECTURE.md`, `TESTING.md`, and `CONTRIBUTING.md`.
+- GitHub Pages deployment guide and browser compatibility notes in `README.md`.
+
+
