@@ -13,3 +13,10 @@
 - [ ] Spool gauge depletes proportionally to segment length.
 - [ ] Moving crystal shards in Level 2 snap the active thread on collision with sparks and screen shake.
 - [ ] Animated wind indicator reflects current drift direction in Level 2.
+
+## Win / Lose & UI
+- [ ] Completing all patterns in Level 1 triggers the victory modal with a **Proceed to Level 2** option.
+- [ ] Depleting moves or spool triggers the defeat modal with a **Retry Level** option.
+- [ ] Title screen, Level Selection, Instructions, and Quit buttons all work cleanly.
+- [ ] Layout adapts smoothly on both desktop and mobile viewports.
+
