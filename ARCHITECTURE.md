@@ -23,3 +23,7 @@ Each frame renders in order:
 5. Quartz-facet hexagonal bobbins with selection halos.
 6. Moving resonant crystal shards and spark particles.
 
+## Pattern Matching & Move Refunds
+After each bobbin wind, `windBobbin` checks the active `thread` sequence against every incomplete pattern (both forward and reversed). An exact match marks the pattern completed, highlights it in emerald, clears the active thread, and refunds the pattern's move bonus.
+
+
