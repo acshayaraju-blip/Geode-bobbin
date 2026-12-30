@@ -16,3 +16,7 @@
 - On-screen toolbar mirrors every keyboard action for mobile and tablet players.
 - Sound effects can be toggled on/off anytime during gameplay.
 
+## Audio System
+- Uses the Web Audio API to synthesize crystalline chimes, rotation clicks, pattern match arpeggios, collision feedback, and victory/defeat cues with zero external audio files.
+
+
